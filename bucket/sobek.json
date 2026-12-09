@@ -7,9 +7,19 @@
         "url": "https://www.xluto.com/pavo"
     },
     "url": "https://github.com/Da-Vinskea/sobek/raw/main/Sobek-for-PC.zip",
-    "hash": "78b6f07c22cc475f06f9135db8677087a56ec37279f3e2684ab8a8ee10200cb6",
+    "hash": "eb62b83ee21a53b54b3773f122305194d6729622c8dfe810d0d94b3cbbefccf4",
     "extract_dir": "Sobek",
-    "bin": [["Sobek.bat", "sobek"]],
-    "shortcuts": [["Sobek.bat", "Sobek"]],
+    "bin": [
+        [
+            "Sobek.bat",
+            "sobek"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "Sobek.bat",
+            "Sobek"
+        ]
+    ],
     "notes": "Open Sobek from the Start menu (or type sobek) and log in with your Xluto account. Sobek is $5 once at xluto.com/pavo."
 }

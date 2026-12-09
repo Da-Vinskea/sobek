@@ -10,8 +10,7 @@ You wake up in your own room. Build anything you can think of in it, LittleBigPl
 **Mac** (Homebrew) — paste into Terminal:
 
 ```
-brew tap da-vinskea/sobek https://github.com/Da-Vinskea/sobek
-brew install --cask sobek
+brew install --cask da-vinskea/sobek/sobek
 ```
 
 **Windows** ([Scoop](https://scoop.sh)) — paste into PowerShell:
@@ -24,7 +23,6 @@ scoop install sobek/sobek
 **Linux** ([Homebrew](https://brew.sh)) — paste into a terminal:
 
 ```
-brew tap da-vinskea/sobek https://github.com/Da-Vinskea/sobek
 brew install da-vinskea/sobek/sobek
 ```
 
